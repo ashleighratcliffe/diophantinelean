@@ -60,8 +60,3 @@ jobs:
 
       - name: Build project
         run: ~/.elan/bin/lake build diophantinelean
-
-      - name: Build blueprint
-        run: |
-          pip3 install leanblueprint
-          ~/.local/bin/leanblueprint all || leanblueprint all

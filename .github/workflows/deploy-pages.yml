@@ -45,21 +45,6 @@ jobs:
           source: home_page
           destination: ./_site
 
-      - name: Build blueprint
-        run: |
-          pip3 install leanblueprint
-          leanblueprint all
-
-      - name: Copy blueprint HTML
-        run: |
-          mkdir -p website/blueprint
-          cp -R blueprint/web/* website/blueprint/
-
-      - name: Copy blueprint PDF
-        run: |
-          mkdir -p website/assets
-          cp blueprint/print/print.pdf website/assets/
-
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
         with:
