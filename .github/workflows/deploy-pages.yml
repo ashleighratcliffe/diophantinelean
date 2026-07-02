@@ -42,7 +42,7 @@ jobs:
       - name: Build with Jekyll
         uses: actions/jekyll-build-pages@v1
         with:
-          source: website
+          source: home_page
           destination: ./_site
 
       - name: Upload Pages artifact
