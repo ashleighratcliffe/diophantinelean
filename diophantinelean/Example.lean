@@ -29,7 +29,7 @@ sorry
 example (x y z : ℤ) (h : x*y*z = 1) : (x = 1 ∧ y =1 ∧ z=1) ∨ (x = 1 ∧ y =-1 ∧ z=-1) ∨ (x = -1 ∧ y = -1 ∧ z=1) ∨ (x = -1 ∧ y =1 ∧ z=-1):=
 sorry
 
-example (x y z : ℤ ) y^2-x*y*z+z^2 ≠ x^3-5 :=
+example (x y z : ℤ ) : y^2 -x*y*z+ z^2 ≠ x^3-5 :=
 sorry
 
 example (x y z : ℤ ) : 9*x^3+y^3=z^2+3:=
