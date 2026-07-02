@@ -14,3 +14,10 @@ For the dashboard to be correct, the repository must follow the same directory a
 The dashboard highlights any open PRs to the Mathlib repository containing the corresponding files.
 
 {% include _upstreaming_dashboard/dashboard.md %}
+
+# DiophantineLean
+
+## Resources
+
+- [Blueprint](./blueprint/)
+- [Blueprint PDF](./assets/print.pdf)

@@ -45,7 +45,6 @@ jobs:
           source: home_page
           destination: ./_site
 
-<<<<<<< HEAD
       - name: Install LaTeX
         run: |
          sudo apt-get update
@@ -71,8 +70,6 @@ jobs:
           mkdir -p website/assets
           cp blueprint/print/print.pdf website/assets/
 
-=======
->>>>>>> parent of 7bf950c (try to build blueprint)
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
         with:
